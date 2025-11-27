@@ -4,10 +4,13 @@ import './App.css'
 
 function App() {
   return (
-    <div>
-        <h1>  Hello - Reis </h1>
-        <About/>
-    </div>
+    <>
+    <About name="Alban"></About>
+    <About name="Jungle"></About>
+    <About name= "Premtim"></About>
+
+    </>
+
   )
 }
 

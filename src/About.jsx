@@ -1,10 +1,10 @@
 import './About.css'
 
-function About() {
+function About(props) {
     return (
         <div>
             <section id="about">
-            <h2>About me</h2>
+            <h2>About {props.name}</h2>
                 <p>
                     I am creative web develoepr focudesd on designs and building modrn, fast, and accessible websites. With a deep passionate
                     for UI/UX DESIGN, I specialize in creating digital experiences that feel itiutive and engaging.
